@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 15px;
+    color: white;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+section {
+    margin-top: 20px;
+}
+
+section h2 {
+    margin-bottom: 10px;
+    border-left: 5px solid #ffd700;
+    padding-left: 10px;
+}
+
+.description p {
+    line-height: 1.6;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+thead {
+    background: #ffd700;
+    color: #1e3c72;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+tbody tr {
+    background: rgba(255,255,255,0.15);
+    transition: 0.3s;
+}
+
+tbody tr:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+.register-btn {
+    text-align: center;
+    margin-top: 25px;
+}
+
+button {
+    background: #ffd700;
+    color: #1e3c72;
+    padding: 12px 30px;
+    font-weight: 600;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+
+form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+input:focus, select:focus {
+    box-shadow: 0 0 8px #ffd700;
+}
+
+#successMessage {
+    margin-top: 15px;
+    text-align: center;
+    color: #00ffcc;
+    font-weight: 600;
+}

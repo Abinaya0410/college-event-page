@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register - Tech Innovators 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1 style="text-align:center;">Event Registration</h1>
+
+    <form id="registrationForm">
+
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="Register Number" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="tel" placeholder="Phone Number" required>
+
+        <select required>
+            <option value="">Select Year</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+        </select>
+
+        <select required>
+            <option value="">Select Event</option>
+            <option>Technical Quiz</option>
+            <option>Paper Presentation</option>
+            <option>Project Expo</option>
+        </select>
+
+        <button type="submit">Submit Registration</button>
+    </form>
+
+    <p id="successMessage"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
